@@ -1,0 +1,7 @@
+{
+  "name": "week04-project-memory",
+  "private": true,
+  "dependencies": {
+    "pi-okf-memory": "0.1.1"
+  }
+}
