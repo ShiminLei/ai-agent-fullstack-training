@@ -1,2 +1,4 @@
 !docs/
 .pi/okf-memory/.meta/
+.work/
+.model-cache/
